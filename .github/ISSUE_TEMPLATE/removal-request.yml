@@ -1,0 +1,33 @@
+name: 🗑️ Removal Request
+description: Ask to have a recipe you submitted removed from RecipeBox
+title: "[Removal] "
+labels: ["removal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this to ask for a recipe you submitted to be removed from the shared collection.
+        We'll follow up here on GitHub.
+  - type: input
+    id: discord-username
+    attributes:
+      label: Your Discord username
+      description: So we can confirm you're the one who submitted it
+      placeholder: "e.g. bluenater"
+    validations:
+      required: true
+  - type: input
+    id: recipe-name
+    attributes:
+      label: Recipe name
+      description: The exact name of the recipe as it's saved (as shown by /recipe or /find)
+      placeholder: "e.g. Grilled Cheese"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason (optional)
+      description: Not required — just helps us if there's context
+    validations:
+      required: false
